@@ -1,0 +1,191 @@
+/* Variables de Color para fácil edición */
+:root {
+    --color-primary: #CC3333; /* Rojo Corazón */
+    --color-bg: #FFFFFF;
+    --color-text: #333333;
+    --color-border: #EEEEEE;
+    --color-accent-green: #66BB6A;
+}
+
+/* Base y Tipografía */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F8F8;
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+    background-color: var(--color-bg);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezado */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.cart-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--color-text);
+}
+
+/* Navegación de Pestañas */
+.tabs-nav {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid var(--color-border);
+    margin-top: 20px;
+}
+
+.tab-button {
+    flex-grow: 1;
+    padding: 15px 10px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-text);
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+    color: var(--color-primary);
+}
+
+/* Estilo para la pestaña ACTIVA */
+.tab-button.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+    background-color: #FAFAFA;
+}
+
+/* Contenido de Pestañas */
+.tabs-content {
+    padding: 20px 20px 30px 20px;
+}
+
+.tab-pane {
+    /* OCULTA todos los paneles por defecto */
+    display: none; 
+    animation: fadeIn 0.5s;
+}
+
+/* MUESTRA SÓLO el panel con la clase 'active' */
+.tab-pane.active {
+    display: block; 
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+h2, h3 {
+    color: var(--color-primary);
+    border-bottom: 1px dashed var(--color-border);
+    padding-bottom: 5px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+/* Estilo de la Sección DESCRIPCION */
+.description-box {
+    background-color: #fcebeb;
+    border: 1px solid var(--color-primary);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.product-image-box {
+    flex: 1;
+    min-height: 150px;
+    background-color: #DDD;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+/* Estilo de la Sección COMPRA */
+.compra-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: #FFF;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.add-to-cart, .buy-now {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+}
+
+.add-to-cart:hover {
+    background-color: #a32828;
+}
+
+.buy-now {
+    background-color: var(--color-accent-green);
+    color: var(--color-bg);
+}
+
+.buy-now:hover {
+    background-color: #55a055;
+}
+
+/* Estilo para placeholders de imágenes */
+.wiring-image, .video-placeholder {
+    width: 100%;
+    min-height: 200px;
+    background-color: #EFEFEF;
+    border: 1px dashed #CCC;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 14px;
+}

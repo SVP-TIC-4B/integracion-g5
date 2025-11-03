@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amor Robótico - RoboticWorld.com.ar</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <h1>RoboticWorld.com.ar</h1>
+        <div class="cart-icon">
+            🛒 <span style="font-size: 12px;">(0)</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="tabs-nav">
+            <button class="tab-button active" data-tab="descripcion">DESCRIPCION</button>
+            <button class="tab-button" data-tab="compra">COMPRA</button>
+            <button class="tab-button" data-tab="como-funciona">COMO FUNCIONA</button>
+            <button class="tab-button" data-tab="armado">ARMADO</button>
+        </nav>
+
+        <div class="tabs-content">
+
+            <section id="descripcion" class="tab-pane active">
+                <h2>¿DE QUÉ SE TRATA NUESTRO AMOR ROBÓTICO?</h2>
+                <div class="description-box">
+                    <p>Este proyecto es una aplicación lúdica, simple e interactiva diseñada para la placa de desarrollo **micro:bit**, transformándola en una herramienta de medición de "amor". Se activa con la presión de dos botones laterales y utiliza la matriz de LEDs para la retroalimentación visual (matriz 5x5 y luces externas), sonido y una perilla (potenciómetro) para regular el volumen de la música. Es el kit perfecto para introducirse en el mundo IoT y aprender a calcular el porcentaje de amor.</p>
+                    <div class="product-image-box">
+                        
+                    </div>
+                </div>
+            </section>
+
+            <section id="compra" class="tab-pane">
+                <h3>Detalles de Compra</h3>
+                <div class="compra-section">
+                    <div class="compra-details">
+                        <div class="product-img-mini">
+                            
+                        </div>
+                        <h3>Amor Robótico Kit</h3>
+                    </div>
+                    <div class="compra-actions">
+                        <p class="price">$45.000</p>
+                        <label for="quantity">Cantidad</label>
+                        <input type="number" id="quantity" value="1" min="1" style="width: 50px; padding: 5px;">
+                        <button class="add-to-cart">Agregar al carrito</button>
+                        <button class="buy-now">Envío Rápido</button>
+                    </div>
+                </div>
+                <p style="margin-top: 15px;">*Precio final. Incluye micro:bit, protoboard, LEDs, potenciómetro y buzzer. No incluye pilas.</p>
+            </section>
+
+            <section id="como-funciona" class="tab-pane">
+                <h3>Lógica de la Medición y Sensores</h3>
+                <div class="function-logic">
+                    <p>Este kit simple cumple la función de mostrar el porcentaje de amor que hay entre dos personas. Esto se lleva a cabo mediante la **presión de los dos botones** (A y B) para iniciar la lectura. El proceso simula una **carga** (corazón titilando y LED Azul parpadeante) para después mostrar el porcentaje de amor con una música de fondo (se activa con la presión del logo), la cual se le puede regular el volumen con una perilla.</p>
+                    
+                    <h4>Indicadores de Nivel (LEDs externos):</h4>
+                    <ul>
+                        <li>**Azul:** Titila mientras la lectura está en curso (Carga).</li>
+                        <li>**Rojo:** $\text{Resultado} < 45\%$.</li>
+                        <li>**Amarillo:** $45\% \leq \text{Resultado} \leq 55\%$.</li>
+                        <li>**Verde:** $\text{Resultado} > 55\%$.</li>
+                    </ul>
+                    
+                    <div class="video-placeholder">
+                        Placeholder para Video Demostrativo
+                    </div>
+                </div>
+                
+                <h3 style="margin-top: 30px;">Componentes Esenciales</h3>
+                <div class="sensor-info-box">
+                    <p>Sensores Externos: Potenciómetro (para volumen).</p>
+                    <p>Sensores Internos: Botones A y B, Logo Táctil.</p>
+                    <p>Actuadores Internos: Matriz de LEDs 5x5.</p>
+                    <p>Actuadores Externos: LEDs de colores (Azul, Rojo, Amarillo, Verde), Parlante/Buzzer.</p>
+                </div>
+            </section>
+
+            <section id="armado" class="tab-pane">
+                <h3>Armado Paso a Paso</h3>
+                <ol>
+                    <li>**Paso 1 (Montaje):** Colocar la micro:bit en su adaptador y montarla en la protoboard (si aplica).</li>
+                    <li>**Paso 2 (Audio):** Conexión del Parlante/Buzzer: Conectar el pin positivo a un pin digital de micro:bit (ej. P0) y el negativo a GND.</li>
+                    <li>**Paso 3 (Feedback Visual):** Conexión de LEDs (R, A, V): Conectar el ánodo (patilla larga) de cada LED a un pin digital diferente (ej. P8, P10, P12) y el cátodo a GND (a través de una resistencia).</li>
+                    <li>**Paso 4 (Volumen):** Conexión del Potenciómetro (Perilla de Volumen): Conectar los pines laterales a 3V y GND, y el pin central a un pin analógico (ej. P2).</li>
+                    <li>**Paso 5 (Programación):** Cargar el código de programación a la placa micro:bit.</li>
+                    <li>**Paso 6 (Prueba):** Encender y verificar la funcionalidad presionando A y B simultáneamente.</li>
+                </ol>
+                <div class="wiring-image">
+                    
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
